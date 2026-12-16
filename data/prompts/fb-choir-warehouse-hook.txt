@@ -1,0 +1,8 @@
+Use @Image1 for the lead singer in a cream linen suit. Use @Image2 for the four backing singers in matching terracotta coats. Use @Image3 for the tall brick warehouse with dusty afternoon sunbeams.
+
+20-second performance clip synced to the track in @Audio1.
+0-7s: Wide shot from the center aisle of @Image3 as dust floats through diagonal sunbeams. The lead singer from @Image1 steps into the bright shaft, eyes closed, singing the verse of @Audio1.
+7-14s: Smooth crane rise revealing the four singers from @Image2 clapping on the backbeat in a semicircle behind him as the choir harmony swells in @Audio1.
+14-20s: Orbiting medium shot around the lead singer as he lifts both hands and hits the final sustained note of @Audio1 while the choir sways in unison.
+
+Use @Audio1 as the unchanged soundtrack.

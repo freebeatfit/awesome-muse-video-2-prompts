@@ -1,0 +1,9 @@
+Use @Image1 for Nadia (30s, sharp bob, dark utility jumpsuit holding a silver aluminum case). Use @Image2 for Tomas (40s, shaved head, charcoal coat, holding a folded floor plan). Use @Image3 for the cramped steel freight elevator lit by one flickering overhead tube.
+
+20-second dialogue scene in natural English, handheld 35mm close coverage.
+0-5s: The elevator jolts to a halt with a metallic clank. Nadia from @Image1 speaks with the voice of @Audio1, eyes locked on the floor indicator: "Tell me you did not pull the freight breaker."
+5-10s: Tomas from @Image2 answers with the voice of @Audio2, folding the paper nervously: "You said cut everything on floor four."
+10-15s: Tight close-up on Nadia glaring sideways at him: "Floor four is the vault. We are in shaft two."
+15-20s: Tomas slowly reaches out and presses the red alarm button; nothing happens. He exhales: "Good news—nobody is coming down here either."
+
+Sound: buzzing fluorescent ballast, dull steel rattle, close dry voices, no music.

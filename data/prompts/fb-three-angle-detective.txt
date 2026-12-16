@@ -1,0 +1,8 @@
+Use @Image1 (four-angle character sheet) for Detective Alvarez: weathered trench coat, silver-streaked beard, thin scar above his left brow and brass watch. Use @Image2 for the rain-soaked ferry pier. Use @Image3 for the dim archive room. Use @Image4 for the narrow diner booth.
+
+24-second three-shot character-consistency sequence on 35mm film.
+0-8s: Wide tracking shot along the misty ferry pier of @Image2. Alvarez from @Image1 checks his brass watch as a ferry horn echoes over the water.
+8-16s: Cut to medium shot inside the archive room of @Image3. Alvarez from @Image1 flips open a manila folder under a green banker's lamp, his coat shoulders still damp with rain.
+16-24s: Cut to close-up in the diner booth of @Image4. Alvarez from @Image1 sets a brass key on the laminated table and looks up quietly: "He never boarded the six o'clock."
+
+Keep Alvarez's face, scar, beard, trench coat and brass watch identical across all three locations. Sound: ferry horn, paper turn, diner murmur, rain on glass.

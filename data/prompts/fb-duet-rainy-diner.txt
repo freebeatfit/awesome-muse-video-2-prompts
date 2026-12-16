@@ -1,0 +1,9 @@
+Use @Image1 for Maya (lead vocalist in a burgundy corduroy jacket). Use @Image2 for Leo (harmony vocalist in a faded olive work shirt). Use @Image3 for the chrome-trimmed midnight diner with rain streaking the glass.
+
+24-second music video duet synced to @Audio1.
+0-8s: Close on Maya from @Image1 leaning against the glowing jukebox in @Image3, singing her opening verse from @Audio1: "Quarter in the slot, same old melody."
+8-16s: Pan across the counter to Leo from @Image2 tapping a spoon against a coffee mug on the snare hits, answering with his line from @Audio1: "Funny how a song remembers more than we do."
+16-24s: Two-shot as Maya slides into the booth beside Leo; they sing the chorus harmony together toward camera as headlights sweep across the wet glass.
+
+Keep both faces, outfits and the diner layout locked to @Image1, @Image2 and @Image3.
+Use @Audio1 as the unaltered soundtrack.
